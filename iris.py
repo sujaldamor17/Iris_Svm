@@ -3,8 +3,7 @@ import pandas as pd
 import joblib
 
 # Load model
-model = joblib.load(r'C:\Users\Lenovo\Desktop\Robotronix Python ML\Machine Learning practice\Svm practice\iris_model.pkl')
-
+model = joblib.load('iris_model.pkl')
 
 
 # Title
